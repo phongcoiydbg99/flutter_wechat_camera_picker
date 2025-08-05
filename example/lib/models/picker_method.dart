@@ -23,7 +23,13 @@ List<PickMethod> pickMethods(BuildContext context) {
       description: context.l10n.pickMethodPhotosAndVideosDescription,
       method: (BuildContext context) => CameraPicker.pickFromCamera(
         context,
-        pickerConfig: const CameraPickerConfig(enableRecording: true),
+        pickerConfig: CameraPickerConfig(
+            enableRecording: true,
+            backButton: ({VoidCallback? onPressed}) => IconButton(
+              icon: const Icon(Icons.arrow_back),
+              onPressed: onPressed,
+            )
+        ),
       ),
     ),
     PickMethod(

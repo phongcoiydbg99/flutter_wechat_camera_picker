@@ -31,6 +31,8 @@ final class CameraPickerConfig {
     this.minimumRecordingDuration = const Duration(seconds: 1),
     this.theme,
     this.textDelegate,
+    this.backButton,
+    this.confirmButton,
     this.cameraQuarterTurns = 0,
     this.resolutionPreset = ResolutionPreset.ultraHigh,
     this.imageFormatGroup = ImageFormatGroup.unknown,
@@ -177,4 +179,12 @@ final class CameraPickerConfig {
   /// the `photo_manager` package.
   /// 使用 `photo_manager` 保存拍摄的文件的权限请求配置。
   final PermissionRequestOption? permissionRequestOption;
+
+  final Widget Function({
+    VoidCallback? onPressed,
+  })? backButton;
+
+  final Widget Function({
+  VoidCallback? onPressed,
+  })? confirmButton;
 }

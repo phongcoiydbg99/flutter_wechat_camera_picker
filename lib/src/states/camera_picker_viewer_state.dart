@@ -228,7 +228,14 @@ class CameraPickerViewerState extends State<CameraPickerViewer> {
   Widget buildBackButton(BuildContext context) {
     return Semantics(
       sortKey: const OrdinalSortKey(0),
-      child: IconButton(
+      child: pickerConfig.backButton?.call(
+        onPressed: () {
+          if (isSavingEntity) {
+            return;
+          }
+          Navigator.of(context).pop();
+        },
+      ) ?? IconButton(
         onPressed: () {
           if (isSavingEntity) {
             return;
@@ -285,7 +292,9 @@ class CameraPickerViewerState extends State<CameraPickerViewer> {
   /// The confirm button for the preview section.
   /// 预览区的确认按钮
   Widget buildConfirmButton(BuildContext context) {
-    return MaterialButton(
+    return pickerConfig.confirmButton?.call(
+      onPressed: createAssetEntityAndPop,
+    ) ?? MaterialButton(
       minWidth: 20,
       height: 32,
       padding: const EdgeInsets.symmetric(horizontal: 20),

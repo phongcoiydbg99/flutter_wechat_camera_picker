@@ -7,99 +7,99 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appTitle => 'WeChat Camera Picker 示例';
+  String get appTitle => 'WeChat Camera Picker Demo';
 
   @override
   String appVersion(Object version) {
-    return '版本：$version';
+    return 'Version: $version';
   }
 
   @override
-  String get appVersionUnknown => '未知';
+  String get appVersionUnknown => 'unknown';
 
   @override
-  String get selectedAssetsText => '已选的资源';
+  String get selectedAssetsText => 'Selected Assets';
 
   @override
   String pickMethodNotice(Object dist) {
-    return '该页面的所有选择器的代码位于 $dist，由 `pickMethods` 定义。';
+    return 'Pickers in this page are located at the $dist, defined by `pickMethods`.';
   }
 
   @override
-  String get pickMethodPhotosName => '拍照';
+  String get pickMethodPhotosName => 'Taking photos';
 
   @override
-  String get pickMethodPhotosDescription => '使用相机拍照。';
+  String get pickMethodPhotosDescription => 'Use cameras only to take photos.';
 
   @override
-  String get pickMethodPhotosAndVideosName => '拍照和录像';
+  String get pickMethodPhotosAndVideosName => 'Taking photos and videos';
 
   @override
-  String get pickMethodPhotosAndVideosDescription => '使用相机进行拍照和录像。';
+  String get pickMethodPhotosAndVideosDescription => 'Use cameras to take photos and videos.';
 
   @override
-  String get pickMethodVideosName => '录像';
+  String get pickMethodVideosName => 'Taking videos';
 
   @override
-  String get pickMethodVideosDescription => '使用相机录像。';
+  String get pickMethodVideosDescription => 'Use cameras only to take videos.';
 
   @override
-  String get pickMethodVideosByTapName => '轻触录像';
+  String get pickMethodVideosByTapName => 'Taking videos by tap';
 
   @override
-  String get pickMethodVideosByTapDescription => '轻触录像按钮进行录像，而不是长按。';
+  String get pickMethodVideosByTapDescription => 'Use cameras only to take videos, but not with long-press, just a single tap.';
 
   @override
-  String get pickMethodSilenceRecordingName => '静音录像';
+  String get pickMethodSilenceRecordingName => 'Silence recording';
 
   @override
-  String get pickMethodSilenceRecordingDescription => '录像时不录制声音。';
+  String get pickMethodSilenceRecordingDescription => 'Make recordings silent.';
 
   @override
-  String get pickMethodNoDurationLimitName => '无时长限制录像';
+  String get pickMethodNoDurationLimitName => 'No duration limit';
 
   @override
-  String get pickMethodNoDurationLimitDescription => '想录多久，就录多久（只要手机健在）。';
+  String get pickMethodNoDurationLimitDescription => 'Record as long as you with (if your device stays alive)...';
 
   @override
-  String get pickMethodCustomizableThemeName => '自定义主题 (ThemeData)';
+  String get pickMethodCustomizableThemeName => 'Customizable theme (ThemeData)';
 
   @override
-  String get pickMethodCustomizableThemeDescription => '可以用亮色或其他颜色及自定义的主题进行选择。';
+  String get pickMethodCustomizableThemeDescription => 'Picking assets with the light theme or with a different color.';
 
   @override
-  String get pickMethodRotateInTurnsName => '旋转选择器的布局';
+  String get pickMethodRotateInTurnsName => 'Rotate picker in turns';
 
   @override
-  String get pickMethodRotateInTurnsDescription => '顺时针旋转选择器的元素布局，不旋转相机视图。';
+  String get pickMethodRotateInTurnsDescription => 'Rotate the picker layout in quarter turns, without the camera preview.';
 
   @override
-  String get pickMethodScalingPreviewName => '缩放相机预览';
+  String get pickMethodScalingPreviewName => 'Scaling for camera preview';
 
   @override
-  String get pickMethodScalingPreviewDescription => '相机预览视图会被放大到覆盖整个屏幕且保持原始的预览比例。';
+  String get pickMethodScalingPreviewDescription => 'Camera preview will be scaled to cover the whole screen of the device with the original aspect ratio.';
 
   @override
-  String get pickMethodLowerResolutionName => '低分辨率拍照';
+  String get pickMethodLowerResolutionName => 'Lower resolutions';
 
   @override
-  String get pickMethodLowerResolutionDescription => '某些情况或机型使用低分辨率拍照会有稳定性改善。';
+  String get pickMethodLowerResolutionDescription => 'Use a lower resolution preset might be helpful in some specific scenarios.';
 
   @override
-  String get pickMethodPreferFrontCameraName => '首选前置摄像头';
+  String get pickMethodPreferFrontCameraName => 'Prefer front camera';
 
   @override
-  String get pickMethodPreferFrontCameraDescription => '在设备支持时首选使用前置摄像头。';
+  String get pickMethodPreferFrontCameraDescription => 'Use the front camera as the preferred lens direction if the device supports.';
 
   @override
-  String get pickMethodPreferFlashlightOnName => '首选闪光灯始终启用';
+  String get pickMethodPreferFlashlightOnName => 'Prefer flashlight always on';
 
   @override
-  String get pickMethodPreferFlashlightOnDescription => '在设备支持时首选闪光灯始终启用。';
+  String get pickMethodPreferFlashlightOnDescription => 'Prefer to keep using the flashlight during captures.';
 
   @override
-  String get pickMethodForegroundBuilderName => '构建前景';
+  String get pickMethodForegroundBuilderName => 'Foreground builder';
 
   @override
-  String get pickMethodForegroundBuilderDescription => '通过 CameraController 构建在相机预览部分的前景 widget。';
+  String get pickMethodForegroundBuilderDescription => 'Build your widgets with the given CameraController on the top of the camera preview.';
 }
